@@ -1,2 +1,6 @@
 Tabs to create: Home (news & mission), Publications, Blog, People, Opportunities
 
+People page:
+ * picture
+ * short bio paragraph (research interests, fun fact or other interests) 
+
