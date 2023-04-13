@@ -1,4 +1,4 @@
-Tabs to create: Home (news & mission), Publications, Blog, People, Opportunities
+Tabs to create: Home (news & mission), Publications, Blog, People/Lab members, Opportunities
 
 Pages we like: <br />
 https://depts.washington.edu/sefsqel/ <br />
