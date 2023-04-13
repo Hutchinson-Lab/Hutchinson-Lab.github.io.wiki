@@ -5,6 +5,8 @@ https://depts.washington.edu/sefsqel/ <br />
 https://www.communityecologylab.com/ <br />
 https://qaeco.com/ <br />
 
+***
+
 People page:
 1. picture
 2. short bio paragraph (PhD/MS student, research interests, fun fact or other interests) in third person
