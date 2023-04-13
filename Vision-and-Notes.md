@@ -6,7 +6,7 @@ People page:
 
 
 Pages we like:
-https://depts.washington.edu/sefsqel/
-https://www.communityecologylab.com/
-https://qaeco.com/
+https://depts.washington.edu/sefsqel/ <br />
+https://www.communityecologylab.com/ <br />
+https://qaeco.com/ <br />
 
