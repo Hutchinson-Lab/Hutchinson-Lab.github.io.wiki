@@ -5,7 +5,7 @@ People page:
  * short bio paragraph (research interests, fun fact or other interests) in third person
 
 
-Pages we like:
+Pages we like: <br />
 https://depts.washington.edu/sefsqel/ <br />
 https://www.communityecologylab.com/ <br />
 https://qaeco.com/ <br />
